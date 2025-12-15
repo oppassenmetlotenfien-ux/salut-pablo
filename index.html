@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Love You ❤️</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+      font-family: 'Comic Sans MS', 'Poppins', sans-serif;
+      overflow: hidden;
+    }
+
+    .container {
+      text-align: center;
+    }
+
+    .banana {
+      font-size: 120px;
+      animation: dance 1s infinite ease-in-out;
+      display: inline-block;
+    }
+
+    @keyframes dance {
+      0% { transform: rotate(0deg) translateY(0); }
+      25% { transform: rotate(15deg) translateY(-10px); }
+      50% { transform: rotate(0deg) translateY(0); }
+      75% { transform: rotate(-15deg) translateY(-10px); }
+      100% { transform: rotate(0deg) translateY(0); }
+    }
+
+    .text {
+      margin-top: 20px;
+      font-size: 48px;
+      color: #fff;
+      text-shadow: 2px 2px 8px rgba(0,0,0,0.2);
+      animation: pop 1.5s infinite;
+    }
+
+    @keyframes pop {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.1); }
+    }
+
+    .hearts span {
+      position: absolute;
+      font-size: 24px;
+      animation: float 4s infinite;
+      opacity: 0;
+    }
+
+    @keyframes float {
+      0% { transform: translateY(0) scale(0.5); opacity: 0; }
+      20% { opacity: 1; }
+      100% { transform: translateY(-300px) scale(1.2); opacity: 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="banana">🍌</div>
+    <div class="text">love you 💕</div>
+  </div>
+
+  <div class="hearts">
+    <span style="left:10%; animation-delay:0s">❤️</span>
+    <span style="left:30%; animation-delay:1s">💖</span>
+    <span style="left:50%; animation-delay:2s">💗</span>
+    <span style="left:70%; animation-delay:1.5s">❤️</span>
+    <span style="left:90%; animation-delay:0.5s">💘</span>
+  </div>
+</body>
+</html>
